@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "SODEXAM Trajectoires",
+  "short_name": "Trajectoires",
+  "description": "Prospective stratégique 2030-2045 de la SODEXAM pour le Comité de Direction : tendances, variables critiques, ruptures, scénarios et recommandations.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6F4",
+  "theme_color": "#FFFFFF",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Scénarios", "url": "./#scenarios", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Simulateur de capacité", "url": "./#simulateur", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Recommandations", "url": "./#recommandations", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "screenshots/bureau.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Synthèse sur ordinateur" },
+    { "src": "screenshots/mobile.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Scénarios sur téléphone" }
+  ]
+}

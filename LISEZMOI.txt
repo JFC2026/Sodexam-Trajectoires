@@ -1,0 +1,53 @@
+SODEXAM TRAJECTOIRES · version installable 1.1 (décembre 2026)
+Diffusion restreinte CODIR
+
+CONTENU DU DOSSIER
+  index.html              l'application (tout le contenu est dedans)
+  manifest.webmanifest    nom, icônes et couleurs de l'application installée
+  sw.js                   enregistre l'application sur l'appareil pour l'usage hors ligne
+  favicon.ico, icons/     icônes TRAJECTOIRE (bureau, Android, iPhone)
+  fonts/                  police Carlito, embarquée pour ne rien charger depuis Internet
+  screenshots/            aperçus affichés par Chrome et Edge au moment de l'installation
+  .nojekyll               fichier vide, à garder : il évite un traitement inutile par GitHub
+
+METTRE EN LIGNE SUR GITHUB PAGES
+  1. Déposer TOUT le contenu du dossier à la racine du dépôt (pas le dossier lui-même).
+     Les fichiers commençant par un point (.nojekyll) doivent être inclus.
+  2. Settings > Pages > Source : "Deploy from a branch", branche main, dossier / (root).
+  3. Attendre une à deux minutes, puis ouvrir l'adresse https://<compte>.github.io/<depot>/
+  4. Le bouton "Télécharger l'application" apparaît en haut à droite.
+
+  L'installation ne fonctionne qu'en https. Ouvert en double-cliquant sur index.html,
+  le contenu s'affiche mais ne s'installe pas et ne se garde pas hors ligne.
+
+INSTALLER
+  Ordinateur Windows ou Mac : Chrome ou Edge, bouton "Télécharger l'application",
+    puis "Installer". Un raccourci arrive sur le bureau et dans le menu Démarrer.
+  Mac avec Safari : menu Fichier > Ajouter au Dock.
+  Android : Chrome, bouton "Télécharger l'application", puis "Installer".
+  iPhone et iPad : Safari, bouton Partager, "Sur l'écran d'accueil", "Ajouter".
+    (Apple n'autorise pas l'installation directe par un bouton : la page affiche
+    la marche à suivre.)
+
+  Après la première ouverture avec connexion, l'application reste consultable
+  sans réseau. Seuls les liens vers les sources externes demandent Internet.
+
+PUBLIER UNE MISE À JOUR
+  1. Remplacer index.html (et les autres fichiers modifiés).
+  2. Dans sw.js, changer la ligne VERSION, par exemple :
+       const VERSION = "trajectoires-1.2.0-2027-01-15";
+     Sans ce changement, les appareils déjà installés gardent l'ancienne version.
+  3. Au lancement suivant avec connexion, chaque utilisateur voit le message
+     "Une mise à jour de Trajectoires est disponible" et clique sur "Mettre à jour".
+
+CONFIDENTIALITÉ
+  Un site GitHub Pages est public : toute personne qui a le lien peut l'ouvrir,
+  même si le dépôt est privé (sauf offre GitHub Enterprise Cloud avec accès restreint).
+  L'application installée garde aussi une copie complète du contenu sur l'appareil.
+  En conséquence :
+    - transmettre le lien de façon nominative, jamais en liste de diffusion large ;
+    - n'installer que sur des appareils protégés par code ou biométrie ;
+    - pour une diffusion durable, préférer un hébergement interne SODEXAM en https
+      ou un accès protégé (Cloudflare Access, Azure Static Web Apps avec authentification).
+  Pour retirer l'application d'un appareil : la désinstaller, puis effacer les données
+  du site dans les réglages du navigateur.
