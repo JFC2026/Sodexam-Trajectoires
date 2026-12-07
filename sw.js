@@ -1,7 +1,7 @@
 /* SODEXAM Trajectoires : service worker
    À chaque mise à jour du contenu, changer VERSION pour que les appareils
    déjà installés reçoivent la nouvelle version. */
-const VERSION = "trajectoires-1.1.0-2026-12-07";
+const VERSION = "trajectoires-1.1.1-2026-12-07";
 const ASSETS = [
   "./",
   "./index.html",
